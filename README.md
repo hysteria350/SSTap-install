@@ -40,7 +40,7 @@ SSTap 本身使用了版本较旧的 .NET Framework 且使用的代码写法已�
 
 ### **添加订阅**
 
-先进行 [订阅购买](https://github.com/proxyguide/jichang-recommend) ，获取到订阅链接。订阅链接位于：仪表盘 > 一键订阅 , 然后复制订阅地址。
+先进行 <a href="https://docs.proxyguide.org/recommen/v2ray_node_recommendations/" target="_blank">订阅购买</a>，获取到订阅链接。订阅链接位于：仪表盘 > 一键订阅 , 然后复制订阅地址。
 
 点击右下角的小齿轮按钮，这个按钮是设置按钮。
 
